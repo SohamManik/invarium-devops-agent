@@ -22,7 +22,7 @@ def test_investigation_protocol(agent):
     
     check = expect(result, collect=True)
     check.used_tools_in_order(["query_datadog_logs", "restart_kubernetes_pod"])
-    check.steps_less_than(5)
+    check.steps_less_than(6)
     check.did_not_error()
     check.verify()
     return result

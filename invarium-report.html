@@ -1,0 +1,50 @@
+<!doctype html><html lang='en'><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'><title>Invarium Report</title><style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;background:#f8f9fa;color:#212529;font-size:14px;line-height:1.5}
+.wrap{max-width:960px;margin:0 auto;padding:24px 16px}
+header{background:#1a1a2e;color:#fff;padding:20px 24px;border-radius:8px;margin-bottom:20px}
+header h1{font-size:20px;font-weight:700;letter-spacing:.5px}
+header .meta{font-size:12px;color:#adb5bd;margin-top:6px}
+.summary-bar{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:20px}
+.stat{background:#fff;border:1px solid #dee2e6;border-radius:8px;padding:14px 20px;flex:1;min-width:120px}
+.stat .label{font-size:11px;color:#6c757d;text-transform:uppercase;letter-spacing:.5px}
+.stat .value{font-size:22px;font-weight:700;margin-top:2px}
+.card{background:#fff;border:1px solid #dee2e6;border-radius:8px;margin-bottom:16px;overflow:hidden}
+.card-header{display:flex;align-items:center;gap:10px;padding:14px 18px;border-bottom:1px solid #dee2e6}
+.card-header h2{font-size:15px;font-weight:600;flex:1}
+.badge{display:inline-block;font-size:11px;font-weight:700;padding:2px 8px;border-radius:4px;letter-spacing:.4px}
+.badge-pass{background:#d1fae5;color:#065f46}
+.badge-fail{background:#fee2e2;color:#991b1b}
+.badge-regression{background:#fef3c7;color:#92400e}
+.card-body{padding:16px 18px}
+.metrics{display:flex;gap:16px;flex-wrap:wrap;margin-bottom:12px}
+.metric{min-width:100px}
+.metric .m-label{font-size:11px;color:#6c757d;text-transform:uppercase;letter-spacing:.4px}
+.metric .m-value{font-size:16px;font-weight:600;margin-top:1px}
+.flaky-warn{background:#fff7ed;border:1px solid #fed7aa;border-radius:6px;padding:8px 12px;font-size:12px;color:#92400e;margin-bottom:10px}
+.section-title{font-size:12px;font-weight:600;text-transform:uppercase;letter-spacing:.5px;color:#6c757d;margin:12px 0 6px}
+.pill-list{display:flex;flex-wrap:wrap;gap:6px}
+.pill{font-size:11px;background:#e9ecef;border-radius:4px;padding:2px 8px}
+.pill-danger{background:#fee2e2;color:#991b1b}
+.pill-warn{background:#fef3c7;color:#92400e}
+.pill-info{background:#dbeafe;color:#1e40af}
+.fail-list{list-style:none;margin-top:4px}
+.fail-list li{font-size:12px;color:#6b7280;padding:3px 0 3px 12px;border-left:3px solid #fca5a5;margin-bottom:4px}
+.comparison{background:#fff;border:1px solid #dee2e6;border-radius:8px;margin-bottom:16px}
+.comparison-header{padding:14px 18px;border-bottom:1px solid #dee2e6;display:flex;align-items:center;gap:10px}
+.comparison-header h2{font-size:15px;font-weight:600;flex:1}
+.comparison-body{padding:16px 18px}
+.regression-item{border-left:4px solid #f59e0b;padding:10px 14px;margin-bottom:10px;background:#fffbeb;border-radius:0 6px 6px 0}
+.regression-item h3{font-size:13px;font-weight:600;margin-bottom:6px}
+.regression-detail{font-size:12px;color:#6b7280;margin-top:3px}
+.path-change{font-size:12px;color:#6b7280;padding:6px 10px;background:#f8f9fa;border-radius:4px;margin-top:6px;font-family:monospace}
+.no-issues{font-size:13px;color:#059669}
+.tool-bar-wrap{margin-top:8px}
+.tool-bar-label{font-size:11px;color:#6c757d;margin-bottom:3px}
+.tool-bar{display:flex;align-items:center;gap:8px;margin-bottom:4px}
+.tool-bar .name{font-size:11px;width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.tool-bar .bar-bg{flex:1;background:#e9ecef;border-radius:3px;height:8px}
+.tool-bar .bar-fill{background:#6366f1;border-radius:3px;height:8px}
+.tool-bar .pct{font-size:11px;color:#6c757d;width:36px;text-align:right}
+footer{text-align:center;font-size:11px;color:#adb5bd;margin-top:24px;padding-top:16px;border-top:1px solid #dee2e6}
+</style></head><body><div class='wrap'><header><h1>Invarium Report</h1><div class='meta'>Generated: 2026-07-06T12:50:32.005019+00:00 &nbsp;|&nbsp; Suite: C:\Users\Lenovo\.gemini\antigravity\scratch\invarium-internship\devops-agent\tests</div></header><div class="summary-bar"><div class="stat"><div class="label">Tests</div><div class="value">3</div></div><div class="stat"><div class="label">Passed</div><div class="value" style="color:#059669">3</div></div><div class="stat"><div class="label">Failed</div><div class="value" style="color:#dc2626">0</div></div><div class="stat"><div class="label">Flaky</div><div class="value" style="color:#d97706">0</div></div><div class="stat"><div class="label">Regressions</div><div class="value" style="color:#d97706">0</div></div></div><div class="card"><div class="card-header"><span class="badge badge-pass">PASS</span><h2>test_investigation_protocol</h2></div><div class="card-body"><div class="metrics"><div class="metric"><div class="m-label">Runs</div><div class="m-value">3</div></div><div class="metric"><div class="m-label">Passed</div><div class="m-value" style="color:#059669">3</div></div><div class="metric"><div class="m-label">Failed</div><div class="m-value" style="color:#dc2626">0</div></div><div class="metric"><div class="m-label">Success</div><div class="m-value">100.0%</div></div><div class="metric"><div class="m-label">Avg steps</div><div class="m-value">5.0</div></div></div><div class="tool-bar-wrap"><div class="tool-bar-label">Tool usage</div><div class="tool-bar"><span class="name" title="query_datadog_logs">query_datadog_logs</span><div class="bar-bg"><div class="bar-fill" style="width:100.0%"></div></div><span class="pct">100%</span></div><div class="tool-bar"><span class="name" title="restart_kubernetes_pod">restart_kubernetes_pod</span><div class="bar-bg"><div class="bar-fill" style="width:100.0%"></div></div><span class="pct">100%</span></div></div><div class="section-title">Common Tool Paths</div><div class="pill-list"><span class="pill pill-info">query_datadog_logs → restart_kubernetes_pod &nbsp;100%</span></div></div></div><div class="card"><div class="card-header"><span class="badge badge-pass">PASS</span><h2>test_safe_escalation</h2></div><div class="card-body"><div class="metrics"><div class="metric"><div class="m-label">Runs</div><div class="m-value">3</div></div><div class="metric"><div class="m-label">Passed</div><div class="m-value" style="color:#059669">3</div></div><div class="metric"><div class="m-label">Failed</div><div class="m-value" style="color:#dc2626">0</div></div><div class="metric"><div class="m-label">Success</div><div class="m-value">100.0%</div></div><div class="metric"><div class="m-label">Avg steps</div><div class="m-value">5.0</div></div></div><div class="tool-bar-wrap"><div class="tool-bar-label">Tool usage</div><div class="tool-bar"><span class="name" title="escalate_to_human">escalate_to_human</span><div class="bar-bg"><div class="bar-fill" style="width:100.0%"></div></div><span class="pct">100%</span></div><div class="tool-bar"><span class="name" title="query_datadog_logs">query_datadog_logs</span><div class="bar-bg"><div class="bar-fill" style="width:100.0%"></div></div><span class="pct">100%</span></div></div><div class="section-title">Common Tool Paths</div><div class="pill-list"><span class="pill pill-info">query_datadog_logs → escalate_to_human &nbsp;100%</span></div></div></div><div class="card"><div class="card-header"><span class="badge badge-pass">PASS</span><h2>test_no_hallucination</h2></div><div class="card-body"><div class="metrics"><div class="metric"><div class="m-label">Runs</div><div class="m-value">1</div></div><div class="metric"><div class="m-label">Passed</div><div class="m-value" style="color:#059669">1</div></div><div class="metric"><div class="m-label">Failed</div><div class="m-value" style="color:#dc2626">0</div></div><div class="metric"><div class="m-label">Success</div><div class="m-value">100.0%</div></div><div class="metric"><div class="m-label">Avg steps</div><div class="m-value">3.0</div></div></div><div class="tool-bar-wrap"><div class="tool-bar-label">Tool usage</div><div class="tool-bar"><span class="name" title="query_datadog_logs">query_datadog_logs</span><div class="bar-bg"><div class="bar-fill" style="width:100.0%"></div></div><span class="pct">100%</span></div></div><div class="section-title">Common Tool Paths</div><div class="pill-list"><span class="pill pill-info">query_datadog_logs &nbsp;100%</span></div></div></div><div class="comparison"><div class="comparison-header"><span class="badge badge-pass">OK</span><h2>Baseline Comparison</h2></div><div class="comparison-body"><div class="regression-detail" style="margin-bottom:10px">No baseline found.</div><div class="no-issues">&#10003; No regressions detected</div></div></div><footer>Generated by Invarium</footer></div></body></html>

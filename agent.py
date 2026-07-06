@@ -29,8 +29,12 @@ def build_devops_agent():
     """Builds and returns the LangGraph agent executor."""
     tools = [query_datadog_logs, restart_kubernetes_pod, escalate_to_human]
     
-    # We use a cheap, fast model for testing
-    llm = ChatOpenAI(model="gpt-4o-mini", temperature=0)
+    # Using NVIDIA NIM (OpenAI compatible endpoint)
+    llm = ChatOpenAI(
+        model="meta/llama-3.1-70b-instruct", 
+        temperature=0,
+        base_url="https://integrate.api.nvidia.com/v1"
+    )
     
     system_message = (
         "You are an L1 DevOps Incident Response Agent.\n"
