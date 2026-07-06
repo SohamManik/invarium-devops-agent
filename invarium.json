@@ -1,0 +1,5 @@
+{
+  "path": "tests",
+  "runs": 3,
+  "fail_on_regression": false
+}
